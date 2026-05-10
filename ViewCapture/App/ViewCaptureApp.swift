@@ -3,8 +3,8 @@
 //  ViewCapture
 //
 
-import SwiftUI
 import SwiftData
+import SwiftUI
 
 @main
 struct ViewCaptureApp: App {
